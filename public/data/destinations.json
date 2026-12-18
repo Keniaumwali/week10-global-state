@@ -1,0 +1,117 @@
+
+[
+  {
+    "id": "kigali",
+    "name": "Kigali",
+    "province": "Kigali City",
+    "type": "City",
+    "description": "Discover Rwanda's vibrant capital, cultural attractions and modern city life.",
+    "activities": [
+      {
+        "id": "kigali-1",
+        "name": "City Tour",
+        "cost": 25000
+      },
+      {
+        "id": "kigali-2",
+        "name": "Kigali Genocide Memorial Visit",
+        "cost": 15000
+      }
+    ]
+  },
+  {
+    "id": "musanze",
+    "name": "Musanze",
+    "province": "Northern Province",
+    "type": "Adventure",
+    "description": "Experience the beautiful Virunga Mountains and Rwanda's mountain adventures.",
+    "activities": [
+      {
+        "id": "musanze-1",
+        "name": "Volcanoes National Park Visit",
+        "cost": 50000
+      },
+      {
+        "id": "musanze-2",
+        "name": "Cultural Village Tour",
+        "cost": 20000
+      }
+    ]
+  },
+  {
+    "id": "rubavu",
+    "name": "Rubavu",
+    "province": "Western Province",
+    "type": "Lake",
+    "description": "Enjoy Lake Kivu, beautiful beaches and relaxing lakeside experiences.",
+    "activities": [
+      {
+        "id": "rubavu-1",
+        "name": "Lake Kivu Boat Trip",
+        "cost": 30000
+      },
+      {
+        "id": "rubavu-2",
+        "name": "Beach Experience",
+        "cost": 15000
+      }
+    ]
+  },
+  {
+    "id": "nyungwe",
+    "name": "Nyungwe",
+    "province": "Southern Province",
+    "type": "Nature",
+    "description": "Explore the rainforest, biodiversity and spectacular canopy walkway.",
+    "activities": [
+      {
+        "id": "nyungwe-1",
+        "name": "Canopy Walk",
+        "cost": 40000
+      },
+      {
+        "id": "nyungwe-2",
+        "name": "Forest Nature Walk",
+        "cost": 25000
+      }
+    ]
+  },
+  {
+    "id": "akagera",
+    "name": "Akagera",
+    "province": "Eastern Province",
+    "type": "Wildlife",
+    "description": "Discover Rwanda's wildlife and beautiful savannah landscapes.",
+    "activities": [
+      {
+        "id": "akagera-1",
+        "name": "Game Drive",
+        "cost": 60000
+      },
+      {
+        "id": "akagera-2",
+        "name": "Lake Ihema Boat Trip",
+        "cost": 35000
+      }
+    ]
+  },
+  {
+    "id": "huye",
+    "name": "Huye",
+    "province": "Southern Province",
+    "type": "Culture",
+    "description": "Discover Rwanda's history, heritage and cultural attractions.",
+    "activities": [
+      {
+        "id": "huye-1",
+        "name": "Ethnographic Museum Visit",
+        "cost": 10000
+      },
+      {
+        "id": "huye-2",
+        "name": "Cultural Exploration",
+        "cost": 15000
+      }
+    ]
+  }
+]
